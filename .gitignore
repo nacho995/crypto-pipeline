@@ -1,0 +1,9 @@
+# Python virtual environment — never commit installed libraries
+.venv/
+
+# Compiled Python
+__pycache__/
+*.pyc
+
+# Local database — this is generated data, it does not belong in git
+data/*.db
